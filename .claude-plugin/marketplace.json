@@ -1,0 +1,5 @@
+{
+  "name": "awawtv-mods",
+  "owner": { "name": "Awawtv" },
+  "plugins": [{ "name": "my-messages-color", "source": "./" }]
+}
